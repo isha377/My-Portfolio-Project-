@@ -747,6 +747,7 @@ html {
         display: block;
         font-size: 3rem;  
     }
+    
     .nav {
         position: absolute;
         top: 100%;
@@ -833,5 +834,8 @@ html {
 @media (max-width: 480px) {
   .resume-list {
     grid-template-columns: repeat(2, minmax(12rem, 1fr)); /* 2 small cards */
-  }
 }
+.menu-icon {
+    display: block;  
+  }
+} 
