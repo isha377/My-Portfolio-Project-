@@ -3,6 +3,17 @@ const navLinks = document.querySelectorAll("header nav a");
 const logoLink = document.querySelector(".logo");
 const sections = document.querySelectorAll("section");
 
+ 
+
+// Mobile menu toggle
+const menuIcon = document.querySelector("#menu-icon"); // hamburger icon
+const navbar = document.querySelector("nav"); // nav links ka container
+
+menuIcon.addEventListener("click", () => {
+  navbar.classList.toggle("active");
+  menuIcon.classList.toggle("bx-x"); // icon change hoga (bx-x for close)
+});
+
 // Scroll into section on nav click
 navLinks.forEach((link, idx) => {
   link.addEventListener("click", (e) => {

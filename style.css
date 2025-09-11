@@ -839,3 +839,34 @@ html {
     display: block;  
   }
 } 
+
+
+/* Default nav hidden in mobile */
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  nav {
+    position: absolute;
+    top: 70px; /* header ke niche */
+    right: -100%; /* hidden by default */
+    background: #fff;
+    flex-direction: column;
+    width: 200px;
+    padding: 1rem;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+
+  nav.active {
+    right: 0; /* show on toggle */
+  }
+
+  #menu-icon {
+    display: block;
+    font-size: 2rem;
+    cursor: pointer;
+}
+}
